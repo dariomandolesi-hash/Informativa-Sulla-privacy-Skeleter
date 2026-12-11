@@ -1,0 +1,32 @@
+Informativa sulla Privacy — Skeleter per Autodesk Fusion
+
+Titolare / Autore: [Mandolesi Design- Dario Mandolesi]
+Contatto di supporto: [dario.mandolesi@gmail.com]
+Ultimo aggiornamento: 11/12/2026
+
+1. Dati raccolti, modalità di raccolta e finalità d'uso
+
+L'applicazione Skeleter non raccoglie, non trasmette e non memorizza alcun dato personale, dato di telemetria, analisi d'uso, dato di pagamento o contenuto progettuale verso server dell'autore o server esterni.
+
+Per il solo funzionamento locale all'interno di Autodesk Fusion, il plug-in legge e salva esclusivamente dati tecnici di modellazione mediante le API ufficiali di Autodesk Fusion (adsk.core / adsk.fusion):
+
+Dati letti localmente durante l'uso: nomi e ID delle configurazioni, nomi ed espressioni dei parametri, nomi e token di sketch, corpi e occorrenze, nonché identificativi (DataFile.id, DataFile.name) dei documenti Fusion selezionati dall'utente.
+Modalità di raccolta e archiviazione: tali metadati tecnici vengono letti su richiesta esplicita dell'utente (o al cambio configurazione/aggiornamento locale del documento) e salvati esclusivamente all'interno degli attributi del file CAD .f3d dell'utente (Design.attributes e Parameter.attributes sotto il gruppo SmartInsert).
+Finalità d'uso: questi metadati sono utilizzati unicamente per mantenere il collegamento associativo con lo scheletro inserito, aggiornare le geometrie REF_ e sincronizzare/proteggere dalla modifica accidentale i parametri importati nel componente figlio. Nessun dato lascia l'ambiente Autodesk Fusion dell'utente.
+2. Condivisione dei dati con terze parti e protezione equivalente
+
+Inserisci Intelligente non condivide, non vende e non trasferisce alcun dato a terze parti.
+
+Il plug-in non integra strumenti di analisi (analytics), reti pubblicitarie, sistemi di tracciamento o SDK di terze parti, né trasferisce dati ad affiliate legali (società madri, controllate o entità correlate).
+L'apertura, l'archiviazione e la sincronizzazione dei file .f3d nel progetto cloud avvengono direttamente tramite l'infrastruttura nativa di Autodesk Fusion, sotto l'account Autodesk dell'utente e in conformità con l'Informativa sulla Privacy di Autodesk.
+Qualora versioni future dell'applicazione dovessero avvalersi di servizi o fornitori terzi, l'autore garantisce che tali terze parti saranno vincolate contrattualmente e tecnicamente a fornire lo stesso livello di protezione dei dati indicato nella presente informativa (o un livello equivalente/superiore).
+3. Criteri di conservazione ed eliminazione dei dati
+Dati presso l'autore: poiché l'applicazione non trasmette né raccoglie dati verso l'autore, l'autore non conserva alcun dato utente sui propri sistemi (tempo di conservazione = zero). Eventuali email inviate spontaneamente dall'utente all'indirizzo di supporto vengono conservate solo per il tempo strettamente necessario a gestire la richiesta di assistenza ed eliminate su richiesta o al termine del supporto.
+Metadati nei documenti locali/Fusion dell'utente: gli attributi SmartInsert salvati all'interno dei file .f3d restano sotto il pieno ed esclusivo controllo dell'utente e vengono conservati finché l'utente mantiene tali attributi nel proprio file.
+4. Revoca del consenso ed eliminazione dei dati
+
+L'utente finale può revocare in qualsiasi momento il consenso all'elaborazione locale e rimuovere i dati tecnici generati dal plug-in procedendo in uno dei seguenti modi:
+
+Disattivazione / Disinstallazione immediata: in Autodesk Fusion aprire Utilità -> Script e moduli aggiuntivi (Shift + S), selezionare InserisciIntelligente, cliccare Arresta, togliere la spunta da Esegui all'avvio e/o rimuovere il modulo aggiuntivo. Da quel momento l'app non leggerà né scriverà più alcun dato.
+Eliminazione dei metadati dal documento: eliminare dal file .f3d i parametri importati (SK_* / parametri bloccati), le feature SmartRemove_* / REF_* e l'occorrenza collegata (oppure cancellare gli attributi del gruppo SmartInsert), quindi salvare il file.
+Richiesta di eliminazione all'autore: per qualsiasi richiesta di informazioni, revoca del consenso o eliminazione di eventuali comunicazioni di supporto inviate in precedenza, l'utente può scrivere a dario.mandolesi@gmail.com indicando l'oggetto "Richiesta eliminazione dati - Inserisci Intelligente"; la richiesta verrà evasa entro 30 giorni.
